@@ -1,5 +1,7 @@
 # Whisper Dictate
 
+![Hold Right Ctrl, speak, release: the text appears at the cursor, in English or Greek](docs/demo.gif)
+
 Push-to-talk voice dictation for Ubuntu, in Greek and English, running
 [Whisper](https://github.com/openai/whisper) locally on your GPU (or CPU). Nothing
 leaves your machine.
